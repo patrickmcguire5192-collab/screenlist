@@ -24,6 +24,12 @@ export function getRecommendations(id) {
   return tmdb(`tv/${id}/recommendations`).then((d) => d.results || [])
 }
 
+// "Where to watch" — streaming/rental/buy options for one country (JustWatch
+// data via TMDB). Returns the region object: { link, flatrate, rent, buy }.
+export function getWatchProviders(id, region = 'US') {
+  return tmdb(`tv/${id}/watch/providers`).then((d) => (d.results || {})[region] || {})
+}
+
 // Build a poster URL. size: w185 | w342 | w500 | original. Returns null if none.
 export function posterUrl(posterPath, size = 'w342') {
   return posterPath ? `${IMG_BASE}/${size}${posterPath}` : null

@@ -1,5 +1,6 @@
 import { posterUrl } from '../lib/tmdb'
 import StarRating from './StarRating'
+import WatchProviders from './WatchProviders'
 
 // One show in a grid. `actions` is rendered in the footer (buttons differ per tab).
 export default function ShowCard({ show, rating, onRate, actions, footnote }) {
@@ -21,6 +22,7 @@ export default function ShowCard({ show, rating, onRate, actions, footnote }) {
         {footnote && <p className="card__footnote">{footnote}</p>}
         {onRate && <StarRating value={rating || 0} onChange={onRate} />}
         {actions && <div className="card__actions">{actions}</div>}
+        <WatchProviders showId={show.id} />
       </div>
     </div>
   )

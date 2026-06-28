@@ -159,6 +159,29 @@ body {
 .btn--ghost { background: transparent; }
 .btn--danger { background: transparent; color: var(--danger); border-color: var(--panel-2); }
 
+/* where to watch */
+.watch { margin-top: 8px; border-top: 1px solid var(--panel-2); padding-top: 8px; }
+.watch__toggle {
+  background: none; border: none; color: var(--muted);
+  font-size: 13px; font-weight: 600; cursor: pointer; padding: 2px 0;
+}
+.watch__toggle:hover { color: var(--text); }
+.watch__panel { margin-top: 6px; display: flex; flex-direction: column; gap: 8px; }
+.watch__hint { color: var(--muted); font-size: 12px; margin: 0; }
+.watch__hint--err { color: var(--danger); }
+.watch__group { display: flex; align-items: center; gap: 8px; }
+.watch__label {
+  color: var(--muted); font-size: 11px; font-weight: 700; text-transform: uppercase;
+  letter-spacing: 0.04em; min-width: 44px;
+}
+.watch__logos { display: flex; flex-wrap: wrap; gap: 6px; }
+.watch__logo {
+  width: 28px; height: 28px; border-radius: 6px; object-fit: cover;
+  background: #fff; /* most provider logos are transparent */
+}
+.watch__credit { color: var(--muted); font-size: 11px; text-decoration: none; }
+.watch__credit:hover { color: var(--accent); text-decoration: underline; }
+
 /* recs + empty */
 .recs__bar { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; flex-wrap: wrap; }
 .recs__hint { color: var(--muted); font-size: 14px; }
