@@ -215,6 +215,17 @@ export default function App() {
           </div>
         )}
       </main>
+
+      <footer className="footer">
+        <p className="footer__sig">Created by Mac McGuire using Claude Code</p>
+        <p className="footer__credit">
+          Data and images provided by{' '}
+          <a href="https://www.themoviedb.org/" target="_blank" rel="noreferrer">TMDB</a>
+          {' '}· streaming info by{' '}
+          <a href="https://www.justwatch.com/" target="_blank" rel="noreferrer">JustWatch</a>.
+          This product uses the TMDB API but is not endorsed or certified by TMDB.
+        </p>
+      </footer>
     </div>
   )
 }
